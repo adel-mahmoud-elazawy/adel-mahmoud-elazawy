@@ -6,8 +6,8 @@
 
 **AI Engineering student · I build ML systems end to end**
 
-<a href="https://www.linkedin.com/in/adel-mahmoud-elazawy"><img src="https://img.shields.io/badge/-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" height="26" /></a>
-<a href="https://github.com/adel-mahmoud-elazawy"><img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" height="26" /></a>
+<a href="https://www.linkedin.com/in/adel-mahmoud-elazawy"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="28" /></a>
+<a href="https://github.com/adel-mahmoud-elazawy"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" height="28" /></a>
 
 </div>
 
